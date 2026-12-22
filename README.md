@@ -7,7 +7,7 @@ Find tools for planning content, investigating a technical issue or tracking how
 
 ⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
 
-> **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-ai-seo-tools/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
+[![Sponsor](https://pricekit.link/github/cat/MKe4Ue.svg?text=Sponsor&color=b02968&motion=1)](https://pricekit.link/MKe4Ue)
 
 ## Find a tool
 
