@@ -76,6 +76,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Profound](https://www.tryprofound.com/) - Estimates prompt volumes and tracks how brands appear in answers and shopping recommendations.
 - [Rankscale AI](https://rankscale.ai/) - Compares brand positions and share of voice across AI platforms for a set of prompts.
 - [Scrunch](https://scrunch.com/) - Tracks citations in generated answers and analyzes visits from AI agents to a website.
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) - Asks ChatGPT, Gemini and Claude five buyer questions for a website's category and shows whether each names the brand and which companies it names instead.
 - [Writesonic](https://writesonic.com/) - Connects AI search visibility to visits and conversions and compares citation share with competitors.
 - [ZipTie](https://ziptie.ai/) - Checks brand mentions, citation rates and sentiment across ChatGPT, Perplexity and Google AI Overviews.
 
