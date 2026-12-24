@@ -70,6 +70,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 ## AI Search Visibility
 
+- [Am I the Answer](https://amitheanswer.com) - Asks ChatGPT, Perplexity, Google AI Overviews and Claude a local business's customer questions and shows whether the business is named and which competitors are named instead.
 - [Knowatoa](https://knowatoa.com/) - Runs buyer questions across AI platforms and shows which companies appear for each client.
 - [OtterlyAI](https://otterly.ai/) - Tracks brand mentions and website citations in ChatGPT, Google AI Overviews and Gemini.
 - [Peec AI](https://peec.ai/) - Identifies sources that influence AI answers about a brand and prioritizes follow-up tasks.
