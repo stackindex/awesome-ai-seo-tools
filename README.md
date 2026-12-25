@@ -85,6 +85,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [AgencyAnalytics](https://agencyanalytics.com/) - Generates written summaries of client reports using custom instructions and connected SEO data.
 - [DashThis](https://dashthis.com/) - Connects reporting dashboards to Claude and ChatGPT for questions about traffic and campaign results.
 - [Databox](https://databox.com/) - Answers questions about live metrics and schedules recurring analyses of search and traffic data.
+- [GSC PAP](https://gscpap.com/) - Answers questions in Claude or ChatGPT about lost clicks and unindexed pages from Search Console, GA4 and Bing data, with history kept past 16 months.
 - [Supermetrics](https://supermetrics.com/connectors/google-search-console) - Brings Google Search Console metrics into AI chats for analysis of query and ranking trends.
 - [Whatagraph](https://whatagraph.com/integrations/google-search-console) - Combines Search Console data with other marketing sources for AI-assisted client reporting.
 
