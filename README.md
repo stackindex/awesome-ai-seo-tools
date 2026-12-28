@@ -70,6 +70,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 ## AI Search Visibility
 
+- [Grades.com AI Reputation](https://www.grades.com/product/ai-reputation) - Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, tracks an AI sentiment score and lists the review sites those answers cite.
 - [Knowatoa](https://knowatoa.com/) - Runs buyer questions across AI platforms and shows which companies appear for each client.
 - [OtterlyAI](https://otterly.ai/) - Tracks brand mentions and website citations in ChatGPT, Google AI Overviews and Gemini.
 - [Peec AI](https://peec.ai/) - Identifies sources that influence AI answers about a brand and prioritizes follow-up tasks.
